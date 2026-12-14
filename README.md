@@ -85,3 +85,11 @@ cd counter-desert-ops
 <sub>Real over decorative — working systems, clean interfaces, honest limits.</sub>
 
 </div>
+
+## Protocol constants
+
+Protocol metadata lives in `src/constants.js` and is mirrored inline in the
+standalone `index.html` for offline use. The page exposes the frozen
+`window.COUNTER_DESERT_OPS_CONSTANTS` object and protocol data attributes for save
+compatibility checks and diagnostics. `PROTOCOL_UPGRADE_FREQUENCY = 7200`
+documents a two-hour review cadence, not an automatic upgrade.

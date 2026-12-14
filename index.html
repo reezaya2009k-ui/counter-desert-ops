@@ -229,6 +229,20 @@
 </div>
 
 <div id="errBox"></div>
+<script>
+/* Protocol constants — mirrored from src/constants.js for offline use. */
+const COUNTER_DESERT_OPS_PROTOCOL =
+  "Browser FPS round protocol with team economy, buy menu, armor and weapons, bot opponents, radar, kill feed, and touch/keyboard controls";
+const COUNTER_DESERT_OPS_PROTOCOL_VERSION = "0.1.0";
+const PROTOCOL_UPGRADE_FREQUENCY = 7200; // seconds (every 2 hours)
+document.documentElement.dataset.protocol = COUNTER_DESERT_OPS_PROTOCOL;
+document.documentElement.dataset.protocolVersion = COUNTER_DESERT_OPS_PROTOCOL_VERSION;
+window.COUNTER_DESERT_OPS_CONSTANTS = Object.freeze({
+  protocol: COUNTER_DESERT_OPS_PROTOCOL,
+  protocolVersion: COUNTER_DESERT_OPS_PROTOCOL_VERSION,
+  protocolUpgradeFrequency: PROTOCOL_UPGRADE_FREQUENCY,
+});
+</script>
 <script src="assets/three.min.js"></script>
 <script>
 'use strict';
